@@ -2,28 +2,28 @@
 class Lmtop < Formula
   desc "Live terminal monitor for language-model usage, quotas, and subscription capacity"
   homepage "https://github.com/ewijaya/lmtop"
-  version "0.4.2"
+  version "0.5.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ewijaya/lmtop/releases/download/v0.4.2/lmtop-0.4.2-aarch64-apple-darwin.tar.gz"
-      sha256 "f88829000634e565a7d5e5795474e5514d0045f9c0118d6a43255d45fb5230d9"
+      url "https://github.com/ewijaya/lmtop/releases/download/v0.5.4/lmtop-0.5.4-aarch64-apple-darwin.tar.gz"
+      sha256 "92728b19f92d894a53e33bdb24351bd520dd088d8da424948fe66250fc9cf3c0"
     end
     on_intel do
-      url "https://github.com/ewijaya/lmtop/releases/download/v0.4.2/lmtop-0.4.2-x86_64-apple-darwin.tar.gz"
-      sha256 "abf35feade93cc9659915bc5ee254d3a3692ac56308cc58224546a0804319990"
+      url "https://github.com/ewijaya/lmtop/releases/download/v0.5.4/lmtop-0.5.4-x86_64-apple-darwin.tar.gz"
+      sha256 "7f7720eec03716dad3d65f2f6d31007b3260679c60573f16038e2eae04630dc3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ewijaya/lmtop/releases/download/v0.4.2/lmtop-0.4.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c9fae90802cb896a06a1b72ec8313442974d8380ca3bc139e58aad9b91d43dd7"
+      url "https://github.com/ewijaya/lmtop/releases/download/v0.5.4/lmtop-0.5.4-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "4e195542a58c467c176a8706e2ddfe46eee1db31bd6849559802020cceb71747"
     end
     on_intel do
-      url "https://github.com/ewijaya/lmtop/releases/download/v0.4.2/lmtop-0.4.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "10e4f43dad7fc9046658f456b23717eb209f8ebd0ced15d679db53264ca3eb7b"
+      url "https://github.com/ewijaya/lmtop/releases/download/v0.5.4/lmtop-0.5.4-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3ee95a1266dddfa5d10c6bf9d3b652de4e7b1e7a7efe03109b1e74d130ab6d31"
     end
   end
 
