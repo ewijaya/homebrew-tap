@@ -5,21 +5,21 @@
 class XteinkCli < Formula
   desc "An unofficial XTEINK XT-Cloud CLI and MCP server for you and your AI agents"
   homepage "https://github.com/ewijaya/xteink-cli"
-  version "0.4.2"
+  version "0.4.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.2/xteink_0.4.2_darwin_amd64.tar.gz"
-      sha256 "2949127f2fedfe3b3b645cd17ad5cef32b9b45d4e9fddbd65a0ebfd105569ad8"
+      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.3/xteink_0.4.3_darwin_amd64.tar.gz"
+      sha256 "a4ef15abd9b95463178686d60dbe354612b8ddd262c4f8884ee1cd025ec2b403"
 
       define_method(:install) do
         bin.install "xteink"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.2/xteink_0.4.2_darwin_arm64.tar.gz"
-      sha256 "3482bc3a6b6a66f36a0f1d4d5cced7a66b41f2f09c9bc2bb34a0dc996b4be5a4"
+      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.3/xteink_0.4.3_darwin_arm64.tar.gz"
+      sha256 "cccc7df24daa76cbeafc83a22ab03ed47b36db47e9dd31166743744163ddd27f"
 
       define_method(:install) do
         bin.install "xteink"
@@ -29,15 +29,15 @@ class XteinkCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.2/xteink_0.4.2_linux_amd64.tar.gz"
-      sha256 "bbf85fe548f3ce3ca7aab6eec6456c544e574544a08d37c35bae0042a8e3e7ec"
+      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.3/xteink_0.4.3_linux_amd64.tar.gz"
+      sha256 "758858d9845158c1fb04fd9c2d9e2ee37e457697123d95ca649bd78187396d4a"
       define_method(:install) do
         bin.install "xteink"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.2/xteink_0.4.2_linux_arm64.tar.gz"
-      sha256 "6430a197f7508af9a58c77bd91667ae24f8cdc013f5caf881c951aa330f56b52"
+      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.3/xteink_0.4.3_linux_arm64.tar.gz"
+      sha256 "9ea40658e00b6a89cabb445001645a5ebd60e56228898fb853aea5f0d7ae34b2"
       define_method(:install) do
         bin.install "xteink"
       end
