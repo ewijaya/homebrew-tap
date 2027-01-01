@@ -1,29 +1,29 @@
-# Generated for xteink-cli release v0.2.0.
+# Generated for xteink-cli release v0.4.1.
 class XteinkCli < Formula
   desc "Unofficial XTEINK XT-Cloud CLI, TUI, and MCP server for you and your AI agents"
   homepage "https://github.com/ewijaya/xteink-cli"
-  version "0.2.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.2.0/xteink_0.2.0_darwin_arm64.tar.gz"
-      sha256 "0de0f9d5dc78021258a3cd4553ce56be20516be2c7fd78d4834bda8e956e3d46"
+      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.1/xteink_0.4.1_darwin_arm64.tar.gz"
+      sha256 "9a305f8bf05298885e8d919c21c6514c545169c16fbd815d7585d6467db3e519"
     end
     on_intel do
-      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.2.0/xteink_0.2.0_darwin_amd64.tar.gz"
-      sha256 "ee3ba3551ee8aca3130a207aa712b9c0f6b6c1f9f37ef120445a53b89393ad45"
+      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.1/xteink_0.4.1_darwin_amd64.tar.gz"
+      sha256 "e335773a264cca8fcc1b8f6093489cbf0dcc7dd3522dcc785a36c3e5a8537f94"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.2.0/xteink_0.2.0_linux_arm64.tar.gz"
-      sha256 "e6c937f3d6c2228660a9dde864132501cc915aab106cf129f45845517bc5a23f"
+      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.1/xteink_0.4.1_linux_arm64.tar.gz"
+      sha256 "7b427522b75b0accf3bce9f465b27bd8765d4beab663a8969548f7323a421c09"
     end
     on_intel do
-      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.2.0/xteink_0.2.0_linux_amd64.tar.gz"
-      sha256 "4495e1338faea34c662116e76dfe361027461f3ec36f3ec3282b03861339654e"
+      url "https://github.com/ewijaya/xteink-cli/releases/download/v0.4.1/xteink_0.4.1_linux_amd64.tar.gz"
+      sha256 "0deb5f61abfd549c5d320521a4749ba75465afecf14a3cb5e7d5359e3bd6081b"
     end
   end
 
